@@ -1,0 +1,60 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ========================
+# Entornos virtuales
+# ========================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ========================
+# Archivos generados por el lab
+# ========================
+*.png
+*.jpg
+*.jpeg
+b0_datos.png
+b11_pipeline.png
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========================
+# IDEs y editores
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# Datos / modelos grandes
+# ========================
+*.csv
+*.h5
+*.pkl
+*.npy
+*.npz
